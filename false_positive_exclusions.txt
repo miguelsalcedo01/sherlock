@@ -3,8 +3,8 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
-Coders Rank
 Codolio
 Cracked Forum
 DeviantArt
@@ -12,17 +12,13 @@ Discord.bio
 GaiaOnline
 GeeksforGeeks
 HackerNews
-HackerRank
 Hashnode
 Hubski
 Instapaper
 LinkedIn
 Linktree
 LushStories
-Minecraft
 ObservableHQ
-Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -33,7 +29,6 @@ Scribd
 SlideShare
 Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
