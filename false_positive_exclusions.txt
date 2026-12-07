@@ -1,6 +1,5 @@
 Airliners
 AniWorld
-Anilist
 Apple Developer
 Apple Discussions
 Archive.org
@@ -14,7 +13,6 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -27,13 +25,16 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
